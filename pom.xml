@@ -74,7 +74,7 @@
          Karaf's spring-security feature does not include (CAS, LDAP). Keep both versions and the
          spring-security feature version range in feature.xml in sync. -->
     <spring-security-servicemix.version>5.7.12_4</spring-security-servicemix.version>
-    <nimbus-jose-jwt.version>10.10</nimbus-jose-jwt.version>
+    <nimbus-jose-jwt.version>10.11</nimbus-jose-jwt.version>
     <tink.version>1.24.0</tink.version>
   </properties>
   <modules>
